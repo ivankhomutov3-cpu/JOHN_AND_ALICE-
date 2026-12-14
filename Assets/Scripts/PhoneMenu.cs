@@ -1,0 +1,2 @@
+using UnityEngine;
+public class PhoneMenu : MonoBehaviour { public GameObject phonePanel; public bool IsOpen{get;private set;} public void TogglePhone(){IsOpen=!IsOpen;if(phonePanel)phonePanel.SetActive(IsOpen);} public void OpenMap(){Debug.Log("Телефон: Карта города");} public void OpenMessages(){Debug.Log("Телефон: Сообщения");} public void OpenGarage(){Debug.Log("Телефон: Гараж");} public void OpenBank(){Debug.Log("Телефон: Банк");} public void OpenMissions(){Debug.Log("Телефон: Миссии");} }
