@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#090d18">
+  <title>JOHN & ALICE: LIFE OF CRIME</title>
+  <link rel="icon" href="data:,">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="game" aria-label="Игровое поле"></canvas>
+
+  <div id="hud">
+    <div class="stat">HP <span id="hp">500</span>/500</div>
+    <div class="stat wanted" id="wanted">☆☆☆☆☆☆☆</div>
+  </div>
+
+  <div id="intro" class="panel">
+    <div class="brand">JOHN &amp; ALICE</div>
+    <div class="subtitle">LIFE OF CRIME</div>
+    <div class="comic">
+      <article><b>КАДР 1</b><span>Большой город. Новая жизнь.</span></article>
+      <article><b>КАДР 2</b><span>Джон встречает Алису.</span></article>
+      <article><b>КАДР 3</b><span>Решения меняют всё.</span></article>
+    </div>
+    <button id="start" class="primary">НАЧАТЬ ИГРУ</button>
+  </div>
+
+  <div id="phone" class="panel" hidden>
+    <h2>ТЕЛЕФОН ДЖОНА</h2>
+    <button data-phone="КАРТА">КАРТА</button>
+    <button data-phone="СООБЩЕНИЯ">СООБЩЕНИЯ</button>
+    <button data-phone="ГАРАЖ">ГАРАЖ</button>
+    <button data-phone="БАНК">БАНК</button>
+    <button data-phone="МИССИИ">МИССИИ</button>
+    <button id="closePhone" class="danger">ЗАКРЫТЬ</button>
+  </div>
+
+  <div id="mission" class="toast" hidden></div>
+
+  <div id="controls">
+    <div class="dpad">
+      <button data-key="ArrowUp" class="up">▲</button>
+      <button data-key="ArrowLeft" class="left">◀</button>
+      <button data-key="ArrowDown" class="down">▼</button>
+      <button data-key="ArrowRight" class="right">▶</button>
+    </div>
+    <div class="actions">
+      <button id="camera">КАМЕРА</button>
+      <button id="phoneButton">ТЕЛЕФОН</button>
+      <button id="wantedUp">+ РОЗЫСК</button>
+      <button id="damage">- 50 HP</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

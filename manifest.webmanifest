@@ -1,0 +1,9 @@
+{
+  "name": "JOHN & ALICE: LIFE OF CRIME",
+  "short_name": "John & Alice",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090d18",
+  "theme_color": "#090d18",
+  "description": "Мобильный браузерный прототип JOHN & ALICE"
+}
